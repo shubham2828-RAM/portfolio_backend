@@ -38,7 +38,7 @@ pub async fn submit_contact(
         name: contact_input.name.clone(),
         email: contact_input.email.clone(),
         message: contact_input.message.clone(),
-        created_at: Utc::now().to_string(),
+        created_at: Utc::now().to_string(), // need to change
     };
 
     let result = collection.insert_one(contact, None).await?;
